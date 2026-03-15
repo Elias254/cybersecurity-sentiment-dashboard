@@ -1,0 +1,33 @@
+[theme]
+primaryColor = "#1F4E78"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
+```
+
+**Save** (Ctrl+S), then **close** this notepad.
+
+---
+
+## 📁 **Folder Structure Should Look Like:**
+```
+DSA8502/
+├── .streamlit/
+│   └── config.toml          ← File 2 (in subfolder)
+├── models/
+│   ├── sentiment_model_latest.pkl
+│   ├── tfidf_latest.pkl
+│   ├── encoder_latest.pkl
+│   ├── scaler_latest.pkl
+│   └── metadata_latest.pkl
+├── streamlit_dashboard.py
+├── streamlit_dashboard_standalone.py
+├── api_server.py
+├── requirements.txt         ← File 1 (in main folder)
+└── test_data_for_dashboard.csv
