@@ -38,7 +38,7 @@ An Explainable AI dashboard for analyzing public sentiment on cybersecurity gove
 
 
 
-\[Click here to view the live dashboard](#) \*(Add link after deployment)\*
+\[Click here to view the live dashboard](#) \*(https://cybersecurity-sentiment-dashboard-5cvrzuibr9ky3rxbkcwe4j.streamlit.app/)\*
 
 
 
