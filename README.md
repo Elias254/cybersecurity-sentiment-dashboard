@@ -74,7 +74,7 @@ MIT License
 
 
 
-\## 👤 Author
+\## 👤 Author: Elias Shamala Muhatia
 
 
 
